@@ -1,0 +1,15 @@
+defaultNamespace: hello-lab
+
+# force everything into this namespace, even if the YAML says otherwise
+# namespace: hello-lab
+
+# a friendly name for the bundle
+name: simple-app
+
+# per-cluster overrides, using the cluster labels you already have
+targetCustomizations:
+  - name: dev
+    clusterSelector:
+      matchLabels:
+        env: dev
+    # kustomize or helm values overrides go here
